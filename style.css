@@ -1,0 +1,1026 @@
+
+/* UMUMIY SOZLAMALAR */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #11100f;
+    color: #f8eee0;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* HEADER */
+
+.header {
+    width: 100%;
+    min-height: 80px;
+    padding: 15px 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    background: #191614;
+    border-bottom: 1px solid #352923;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    font-size: 35px;
+}
+
+.logo h2 {
+    color: #ff702c;
+    font-size: 21px;
+}
+
+.logo p {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #c5a68e;
+}
+
+.nav {
+    display: flex;
+    gap: 25px;
+}
+
+.nav a {
+    color: #d9c9b8;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #ff702c;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.phone {
+    font-size: 14px;
+    color: #f5d5bd;
+}
+
+.cart-button {
+    position: relative;
+    width: 45px;
+    height: 45px;
+
+    border: none;
+    border-radius: 12px;
+    background: #9f2f1e;
+
+    color: white;
+    font-size: 20px;
+}
+
+#cartCount {
+    position: absolute;
+    top: -7px;
+    right: -7px;
+
+    width: 20px;
+    height: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    background: #ff702c;
+    font-size: 11px;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 450px;
+    padding: 70px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background:
+        radial-gradient(circle at 80% 50%, #492417, transparent 45%),
+        linear-gradient(110deg, #211713, #100e0d);
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-label {
+    color: #ff8a43;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    margin: 20px 0;
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.1;
+}
+
+.hero h1 span {
+    display: block;
+    color: #ff702c;
+}
+
+.hero p {
+    max-width: 400px;
+    color: #c8b9a9;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.hero-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 25px;
+
+    border-radius: 8px;
+    background: #b83b22;
+
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: #ff702c;
+    transform: translateY(-3px);
+}
+
+.hero-image {
+    width: 320px;
+    height: 320px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid #70331f;
+    border-radius: 50%;
+
+    background: #2b1b15;
+    box-shadow: 0 0 70px #792d1d55;
+}
+
+.hero-image span {
+    font-size: 150px;
+}
+
+
+/* MENU */
+
+.menu-section {
+    padding: 70px 5%;
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.small-title {
+    color: #ff702c;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    margin-top: 10px;
+}
+
+.section-heading p {
+    color: #a99a8c;
+    font-size: 14px;
+}
+
+.categories {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.category-btn {
+    padding: 12px 20px;
+
+    border: 1px solid #514038;
+    border-radius: 8px;
+
+    background: #201a17;
+    color: #e5d6c7;
+
+    transition: 0.3s;
+}
+
+.category-btn:hover,
+.category-btn.active {
+    background: #a83220;
+    border-color: #a83220;
+    color: white;
+}
+
+
+/* TAOMLAR GRID */
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+
+/* JAVASCRIPT YARATADIGAN KARTOCHKALAR */
+
+.food-card {
+    overflow: hidden;
+    border: 1px solid #44332b;
+    border-radius: 14px;
+
+    background: #201a17;
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-5px);
+    border-color: #ff702c;
+}
+
+.food-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.food-info {
+    padding: 16px;
+}
+
+.food-info h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.food-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.food-price {
+    color: #ff8646;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.add-cart {
+    padding: 10px 13px;
+    border: none;
+    border-radius: 7px;
+
+    background: #b83b22;
+    color: white;
+
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.add-cart:hover {
+    background: #ff702c;
+}
+
+
+/* ABOUT */
+
+.about-section {
+    margin: 30px 5%;
+    padding: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border: 1px solid #493329;
+    border-radius: 15px;
+
+    background: linear-gradient(120deg, #291b16, #181311);
+}
+
+.about-content {
+    max-width: 600px;
+}
+
+.about-content h2 {
+    margin: 15px 0;
+    font-size: 35px;
+}
+
+.about-content h2 span {
+    color: #ff702c;
+}
+
+.about-content p {
+    color: #c1afa0;
+    line-height: 1.8;
+}
+
+.about-icon {
+    font-size: 100px;
+}
+
+
+/* FOOTER */
+
+.footer {
+    margin-top: 80px;
+    padding: 50px 5% 20px;
+
+    background: #191513;
+    border-top: 1px solid #44332b;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.footer h3 {
+    margin-bottom: 15px;
+    color: #ff8646;
+}
+
+.footer p,
+.footer a {
+    color: #c3b2a3;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-logo h2 {
+    color: #ff702c;
+}
+
+.map {
+    height: 180px;
+    margin: 35px 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #493329;
+    border-radius: 10px;
+
+    background: #211a16;
+    color: #c3b2a3;
+}
+
+.copyright {
+    padding-top: 20px;
+    border-top: 1px solid #44332b;
+
+    color: #8f8176;
+    text-align: center;
+    font-size: 13px;
+}
+
+
+/* SAVAT PANELI */
+
+.cart-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: flex-end;
+
+    background: #000000aa;
+}
+
+.cart-panel {
+    width: 450px;
+    max-width: 100%;
+    height: 100%;
+
+    overflow-y: auto;
+    padding: 25px;
+
+    background: #1c1714;
+    border-left: 1px solid #51372a;
+}
+
+.cart-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding-bottom: 20px;
+    border-bottom: 1px solid #493329;
+}
+
+.close-btn {
+    width: 35px;
+    height: 35px;
+
+    border: none;
+    border-radius: 7px;
+
+    background: #493329;
+    color: white;
+    font-size: 17px;
+}
+
+.cart-items {
+    padding: 25px 0;
+}
+
+.empty-cart {
+    padding: 30px;
+    text-align: center;
+    color: #a99a8c;
+}
+
+.cart-total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 20px 0;
+    border-top: 1px solid #493329;
+    border-bottom: 1px solid #493329;
+
+    font-size: 18px;
+}
+
+.cart-total strong {
+    color: #ff8646;
+}
+
+
+/* BUYURTMA FORMASI */
+
+#orderForm {
+    padding-top: 25px;
+}
+
+#orderForm h3 {
+    margin-bottom: 20px;
+}
+
+#orderForm > label,
+.form-label {
+    display: block;
+    margin: 15px 0 8px;
+    color: #e8d7c8;
+    font-size: 14px;
+}
+
+#orderForm input:not([type="radio"]),
+#orderForm textarea {
+    width: 100%;
+    padding: 13px;
+
+    border: 1px solid #493329;
+    border-radius: 7px;
+
+    outline: none;
+    background: #29211c;
+    color: white;
+    font-family: inherit;
+}
+
+#orderForm input:focus,
+#orderForm textarea:focus {
+    border-color: #ff702c;
+}
+
+#orderForm textarea {
+    resize: vertical;
+}
+
+.delivery-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.delivery-options label {
+    color: #d9c9b8;
+    font-size: 14px;
+}
+
+.delivery-options input {
+    accent-color: #ff702c;
+}
+
+.submit-order {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #b83b22;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.submit-order:hover {
+    background: #ff702c;
+}
+
+
+/* MUVAFFAQIYAT OYNASI */
+
+.success-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+    background: #000000bb;
+}
+
+.success-content {
+    width: 100%;
+    max-width: 380px;
+
+    padding: 35px;
+    border: 1px solid #493329;
+    border-radius: 15px;
+
+    background: #211a16;
+    text-align: center;
+}
+
+.success-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    background: #327b3b;
+
+    font-size: 30px;
+}
+
+.success-content h2 {
+    margin-bottom: 12px;
+    color: #ff8646;
+}
+
+.success-content p {
+    color: #c3b2a3;
+    line-height: 1.6;
+}
+
+.success-content button {
+    margin-top: 20px;
+    padding: 12px 30px;
+
+    border: none;
+    border-radius: 7px;
+
+    background: #b83b22;
+    color: white;
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .nav {
+        display: none;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        padding: 50px 5%;
+    }
+
+    .hero-image {
+        width: 230px;
+        height: 230px;
+    }
+
+    .hero-image span {
+        font-size: 110px;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* TELEFON */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 12px 4%;
+    }
+
+    .logo h2 {
+        font-size: 17px;
+    }
+
+    .logo p {
+        font-size: 8px;
+    }
+
+    .logo-icon {
+        font-size: 27px;
+    }
+
+    .phone {
+        display: none;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 45px 6%;
+        text-align: center;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero p {
+        margin: auto;
+        font-size: 14px;
+    }
+
+    .hero-image {
+        display: none;
+    }
+
+    .menu-section {
+        padding: 45px 4%;
+    }
+
+    .section-heading {
+        display: block;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .section-heading p {
+        margin-top: 10px;
+    }
+
+    .categories {
+        gap: 8px;
+    }
+
+    .category-btn {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .food-card img {
+        height: 125px;
+    }
+
+    .food-info {
+        padding: 10px;
+    }
+
+    .food-info h3 {
+        font-size: 14px;
+    }
+
+    .food-price {
+        font-size: 13px;
+    }
+
+    .add-cart {
+        padding: 8px;
+        font-size: 11px;
+    }
+
+    .about-section {
+        margin: 20px 4%;
+        padding: 25px;
+    }
+
+    .about-content h2 {
+        font-size: 26px;
+    }
+
+    .about-icon {
+        display: none;
+    }
+
+    .footer {
+        padding: 35px 5% 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px 15px;
+    }
+
+    .footer h3 {
+        font-size: 15px;
+    }
+
+    .footer p,
+    .footer a {
+        font-size: 12px;
+    }
+
+    .cart-panel {
+        padding: 20px;
+    }
+
+}
+
+/* SAVAT MAHSULOTLARI */
+
+.cart-product {
+    padding: 15px 0;
+    border-bottom: 1px solid #493329;
+}
+
+.cart-product h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.cart-product p {
+    color: #ff8646;
+    margin-bottom: 12px;
+}
+
+.cart-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.cart-controls button {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 6px;
+    background: #9f2f1e;
+    color: white;
+    font-size: 18px;
+}
+
+.cart-controls span {
+    font-size: 16px;
+}
+
+
+/* TIL TANLASH */
+
+.lang-switch {
+    display: flex;
+    gap: 4px;
+    padding: 3px;
+    border: 1px solid #514038;
+    border-radius: 10px;
+    background: #201a17;
+}
+
+.lang-btn {
+    padding: 8px 11px;
+    border: none;
+    border-radius: 7px;
+    background: transparent;
+    color: #d9c9b8;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.lang-btn:hover {
+    color: #ff702c;
+}
+
+.lang-btn.active {
+    background: #a83220;
+    color: white;
+}
+
+.lang-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+    background: #000000dd;
+}
+
+.lang-content {
+    width: 100%;
+    max-width: 400px;
+    padding: 35px;
+
+    border: 1px solid #493329;
+    border-radius: 15px;
+
+    background: #211a16;
+    text-align: center;
+}
+
+.lang-content .lang-icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.lang-content h2 {
+    margin-bottom: 6px;
+    color: #ff8646;
+}
+
+.lang-content p {
+    margin-bottom: 22px;
+    color: #c3b2a3;
+    font-size: 14px;
+}
+
+.lang-choice {
+    display: block;
+    width: 100%;
+    margin-top: 12px;
+    padding: 15px;
+
+    border: 1px solid #514038;
+    border-radius: 9px;
+
+    background: #29211c;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.lang-choice:hover {
+    background: #a83220;
+    border-color: #a83220;
+}
+
+@media (max-width: 600px) {
+    .header-right {
+        gap: 10px;
+    }
+
+    .lang-btn {
+        padding: 7px 8px;
+        font-size: 12px;
+    }
+}
+
+
+/* SVG IKONKALAR (emoji o'rniga) */
+
+.icon {
+    width: 1em;
+    height: 1em;
+    flex-shrink: 0;
+}
+
+.logo-icon {
+    display: flex;
+    color: #ff702c;
+}
+
+.logo-icon .icon {
+    width: 35px;
+    height: 35px;
+}
+
+.cart-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cart-button .icon {
+    width: 22px;
+    height: 22px;
+}
+
+.cart-title,
+.footer-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.about-icon {
+    color: #ff702c;
+}
+
+.about-icon .icon {
+    width: 100px;
+    height: 100px;
+}
+
+@media (max-width: 600px) {
+    .logo-icon .icon {
+        width: 27px;
+        height: 27px;
+    }
+}
+
+
+/* HEADER — tepada qotib turadi */
+
+html {
+    scroll-padding-top: 80px;
+}
+
+body {
+    padding-top: 80px;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 500;
+    height: 80px;
+}

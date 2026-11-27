@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Xasan bobo | Shashlik</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            <span class="logo-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></span>
+            <div>
+                <h2>Xasan bobo</h2>
+                <p>SHASHLIK HOUSE</p>
+            </div>
+        </div>
+
+        <nav class="nav">
+            <a href="#home" data-i18n="nav_home">Bosh sahifa</a>
+            <a href="#menu" data-i18n="nav_menu">Menyu</a>
+            <a href="#about" data-i18n="nav_about">Biz haqimizda</a>
+            <a href="#contact" data-i18n="nav_contact">Aloqa</a>
+        </nav>
+
+        <div class="header-right">
+
+            <div class="lang-switch">
+                <button class="lang-btn" data-lang="uz">UZ</button>
+                <button class="lang-btn" data-lang="ru">RU</button>
+            </div>
+
+            <a href="tel:+998901234567" class="phone">
+                ☎ +998 90 123 45 67
+            </a>
+
+            <button class="cart-button" id="openCart">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+                <span id="cartCount">0</span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="hero-label" data-i18n="hero_label">
+                MILLIY TA'M VA SIFAT
+            </span>
+
+            <h1>
+                <span style="display:inline;color:inherit" data-i18n="hero_title1">Haqiqiy ta'm,</span>
+                <span data-i18n="hero_title2">haqiqiy shashlik!</span>
+            </h1>
+
+            <p data-i18n="hero_text">
+                Eng sara go'sht, tabiiy ziravorlar
+                va mahorat bilan tayyorlangan shashliklar.
+            </p>
+
+            <a href="#menu" class="hero-button" data-i18n="hero_btn">
+                Menyuni ko'rish →
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+            <span>🍢</span>
+        </div>
+
+    </section>
+
+
+    <!-- MENU -->
+    <section class="menu-section" id="menu">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="small-title" data-i18n="menu_small">BIZNING TAOMLAR</span>
+                <h2 data-i18n="menu_title">Bizning menyu</h2>
+            </div>
+
+            <p data-i18n="menu_sub">
+                O'zingiz yoqtirgan taomni tanlang
+            </p>
+
+        </div>
+
+
+        <!-- KATEGORIYALAR -->
+        <div class="categories">
+
+            <button class="category-btn active" data-category="all" data-i18n="cat_all">
+                Barchasi
+            </button>
+
+            <button class="category-btn" data-category="birinchi" data-i18n="cat_birinchi">
+                🍲 Birinchi taomlar
+            </button>
+
+            <button class="category-btn" data-category="firma" data-i18n="cat_firma">
+                👨‍🍳 Firma taomlari
+            </button>
+
+            <button class="category-btn" data-category="shashlik" data-i18n="cat_shashlik">
+                🍢 Shashliklar
+            </button>
+
+            <button class="category-btn" data-category="salat" data-i18n="cat_salat">
+                🥗 Salatlar va gazaklar
+            </button>
+
+            <button class="category-btn" data-category="garnir" data-i18n="cat_garnir">
+                🍟 Garnirlar
+            </button>
+
+        </div>
+
+
+        <!-- TAOMLAR JOYLASHADIGAN QISM -->
+        <div class="menu-grid" id="menuGrid">
+
+            <!-- Mahsulot kartochkalari JavaScript orqali chiqadi -->
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+
+        <div class="about-content">
+
+            <span class="small-title" data-i18n="about_small">XASAN BOBO SHASHLIK</span>
+
+            <h2>
+                <span style="color:inherit" data-i18n="about_title1">Har bir luqmada</span>
+                <span data-i18n="about_title2">o'zgacha ta'm!</span>
+            </h2>
+
+            <p data-i18n="about_text">
+                Biz har bir taomni mehr va e'tibor bilan
+                tayyorlaymiz. Sifatli mahsulotlar,
+                mazali taomlar va samimiy xizmat —
+                bizning asosiy maqsadimiz.
+            </p>
+
+        </div>
+
+        <div class="about-icon">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+
+        <div class="footer-content">
+
+            <div class="footer-logo">
+                <h2 class="footer-title"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg><span>Xasan bobo</span></h2>
+                <p data-i18n="footer_slogan">Haqiqiy shashlik ta'mi!</p>
+            </div>
+
+            <div>
+                <h3 data-i18n="footer_hours">Ish vaqti</h3>
+                <p data-i18n="footer_hours_val">Har kuni: 10:00 – 23:00</p>
+            </div>
+
+            <div>
+                <h3 data-i18n="footer_address">Manzil</h3>
+                <p data-i18n="footer_address_val">Toshkent shahri, manzil...</p>
+            </div>
+
+            <div>
+                <h3 data-i18n="footer_phone">Telefon</h3>
+                <a href="tel:+998901234567">
+                    +998 90 123 45 67
+                </a>
+            </div>
+
+        </div>
+
+        <div class="map" data-i18n="map_text">
+            📍 Bu yerga Google Maps xaritasi joylashtiriladi
+        </div>
+
+        <div class="copyright" data-i18n="copyright">
+            © 2026 Xasan bobo. Barcha huquqlar himoyalangan.
+        </div>
+
+    </footer>
+
+
+    <!-- SAVAT PANELI -->
+    <div class="cart-overlay" id="cartOverlay" hidden>
+
+        <div class="cart-panel" id="cartPanel">
+
+            <div class="cart-header">
+
+                <h2 class="cart-title"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg><span data-i18n="cart_title">Savatcha</span></h2>
+
+                <button id="closeCart" class="close-btn">
+                    ✕
+                </button>
+
+            </div>
+
+            <!-- SAVAT MAHSULOTLARI -->
+            <div class="cart-items" id="cartItems">
+
+                <p class="empty-cart">Savat bo'sh</p>
+
+            </div>
+
+            <!-- JAMI -->
+            <div class="cart-total">
+                <span data-i18n="cart_sum">Jami:</span>
+                <strong id="cartTotal">0 so'm</strong>
+            </div>
+
+
+            <!-- BUYURTMA FORMASI -->
+            <form id="orderForm">
+
+                <h3 data-i18n="order_info">Buyurtma ma'lumotlari</h3>
+
+                <label for="customerName" data-i18n="order_name">Ismingiz</label>
+
+                <input
+                    type="text"
+                    id="customerName"
+                    data-i18n-placeholder="order_name_ph"
+                    placeholder="Ismingizni kiriting"
+                >
+
+                <label for="customerPhone" data-i18n="order_phone">Telefon raqamingiz</label>
+
+                <input
+                    type="tel"
+                    id="customerPhone"
+                    placeholder="+998 90 123 45 67"
+                >
+
+                <p class="form-label" data-i18n="order_type">Buyurtma turi</p>
+
+                <div class="delivery-options">
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="deliveryType"
+                            value="delivery"
+                            checked
+                        >
+                        <span data-i18n="order_delivery">Yetkazib berish</span>
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="deliveryType"
+                            value="pickup"
+                        >
+                        <span data-i18n="order_pickup">Olib ketaman</span>
+                    </label>
+
+                </div>
+
+                <div id="addressGroup">
+
+                    <label for="customerAddress" data-i18n="order_address">
+                        Yetkazib berish manzili
+                    </label>
+
+                    <input
+                        type="text"
+                        id="customerAddress"
+                        data-i18n-placeholder="order_address_ph"
+                        placeholder="Manzilingizni kiriting"
+                    >
+
+                </div>
+
+                <label for="orderComment" data-i18n="order_comment">Izoh</label>
+
+                <textarea
+                    id="orderComment"
+                    data-i18n-placeholder="order_comment_ph"
+                    placeholder="Qo'shimcha izoh..."
+                    rows="3"
+                ></textarea>
+
+                <button type="submit" class="submit-order" data-i18n="order_submit">
+                    Buyurtma berish →
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- BUYURTMA MUVAFFAQIYATLI YUBORILDI -->
+    <div class="success-modal" id="successModal" hidden>
+
+        <div class="success-content">
+
+            <div class="success-icon">✓</div>
+
+            <h2 data-i18n="success_title">Buyurtmangiz qabul qilindi!</h2>
+
+            <p data-i18n="success_text">
+                Biz siz bilan tez orada bog'lanamiz.
+            </p>
+
+            <button id="successClose" data-i18n="success_btn">
+                Yaxshi
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
